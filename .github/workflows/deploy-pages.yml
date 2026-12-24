@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: "22"
       - name: Unpack source
-        run: unzip -q yingying-source-v2.zip -d /tmp/yingying-source
+        run: unzip -q yingying-source-v3.zip -d /tmp/yingying-source
       - name: Install dependencies and build
         working-directory: /tmp/yingying-source/galaxy-christmas-tree
         run: npm install --no-audit --no-fund && npm run build
